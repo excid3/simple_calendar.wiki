@@ -1,6 +1,6 @@
 Welcome to the simple_calendar wiki!
 
-h3 how to calculate the date range for a month view
+## how to calculate the date range for a month view
 
 the below snippets calculates the date range exactly like the lib does. so you can then use this date range for filtering your events in the database (storage) layer.
 
